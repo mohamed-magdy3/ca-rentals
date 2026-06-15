@@ -1,0 +1,6 @@
+{
+  "name": "California Coast Apartment Rentals",
+  "description": "Premium rental search engine along the California coastline featuring interactive vector maps, real-time availability filters, dual-mode gallery/virtual 3D tours, and secure tenant-landlord messaging channels integrated with Gemini roleplay replies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
